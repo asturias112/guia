@@ -2,7 +2,7 @@
    Estrategia: red primero y, si no hay conexión, lo último guardado.
    Así el contenido se actualiza solo cuando hay red y la guía sigue
    funcionando en zonas sin cobertura. Subir CACHE al cambiar la estructura. */
-var CACHE = 'sepa-guia-v3';
+var CACHE = 'sepa-guia-v4';
 var BASE = [
   './',
   'index.html',
@@ -16,7 +16,8 @@ var BASE = [
   'img/icono-procedimiento.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',
-  'data/indice.json'
+  'data/indice.json',
+  'mapas/repetidores.svg'
 ];
 
 self.addEventListener('install', function (e) {

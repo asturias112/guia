@@ -3,7 +3,7 @@
     {
       "id": "indicativos",
       "titulo": "Indicativos",
-      "descripcion": "Indicativos de radio del SEPA y del RD 38/2026",
+      "descripcion": "Indicativos de radio del SEPA, del RD 38/2026 y canales por zona",
       "icono": "img/icono-portofono.svg",
       "items": [
         {
@@ -21,6 +21,14 @@
           "icono": "🌲",
           "estado": "vigente",
           "archivo": "data/indicativos/rd-38-2026.json"
+        },
+        {
+          "id": "repetidores",
+          "titulo": "Repetidores y canales",
+          "descripcion": "Mapa: qué canal poner en cada zona",
+          "icono": "📡",
+          "estado": "vigente",
+          "archivo": "data/indicativos/repetidores.json"
         }
       ]
     },
