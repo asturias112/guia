@@ -10,8 +10,8 @@
           "id": "sepa",
           "titulo": "Indicativos SEPA",
           "descripcion": "Sistema propio de Bomberos de Asturias",
-          "icono": "🚒",
-          "estado": "borrador",
+          "icono": "img/cascos/casco-amarillo.png",
+          "estado": "vigente",
           "archivo": "data/indicativos/sepa.json"
         },
         {

@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '0.4.0';
+  var VERSION = '0.5.0';
   var vista = document.getElementById('vista');
   var migas = document.getElementById('migas');
   var buscar = document.getElementById('buscar');
@@ -81,6 +81,14 @@
           '<img src="' + esc(b.src) + '" alt="' + esc(b.alt || b.titulo || 'Esquema') + '" loading="lazy" data-zoom>' +
           (b.pie ? '<figcaption>' + fmt(b.pie) + '</figcaption>' : '') +
           '</figure></section>';
+      case 'indicativos':
+        return '<section class="bloque">' + h + '<div class="ind-lista">' + (b.items || []).map(function (it) {
+          return '<div class="ind">' +
+            (it.img ? '<img class="ind-img" src="' + esc(it.img) + '" alt="">' : '') +
+            '<div class="ind-txt"><div class="ind-cod">' + esc(it.codigo) + '</div>' +
+            '<div class="ind-quien">' + esc(it.quien) + '</div>' +
+            (it.texto ? '<div class="ind-desc">' + fmt(it.texto) + '</div>' : '') + '</div></div>';
+        }).join('') + '</div></section>';
       case 'fases':
         return '<section class="fases">' + (b.fases || []).map(function (f, i, todas) {
           return '<div class="fase">' +
@@ -108,6 +116,7 @@
       partes.push(b.titulo);
       partes = partes.concat(b.texto || [], b.pasos || [], b.elementos || [], b.columnas || [], b.pie || '');
       (b.filas || []).forEach(function (fila) { partes = partes.concat(fila); });
+      (b.items || []).forEach(function (it) { partes = partes.concat(it.codigo, it.quien, it.texto); });
       (b.fases || []).forEach(function (f) {
         partes.push(f.titulo);
         (f.pasos || []).forEach(function (p) { partes = partes.concat(p.quien, p.titulo, p.puntos || []); });
