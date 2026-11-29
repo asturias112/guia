@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '0.2.0';
+  var VERSION = '0.3.0';
   var vista = document.getElementById('vista');
   var migas = document.getElementById('migas');
   var buscar = document.getElementById('buscar');
