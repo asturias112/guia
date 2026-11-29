@@ -20,81 +20,262 @@
     },
     {
       "tipo": "tabla",
-      "titulo": "Medios aéreos del SEPA",
-      "columnas": ["Aeronave", "Misión", "Indicativo", "Pronunciación"],
+      "titulo": "🚁 Medios aéreos del SEPA",
+      "columnas": [
+        "Aeronave",
+        "Misión",
+        "Indicativo",
+        "Pronunciación"
+      ],
       "filas": [
-        ["BA00", "Coordinación", "**BA00-HP**", "Bomberos 00 Hotel-Papa"],
-        ["BA01", "Extinción", "**BA01-LP**", "Bomberos 01 Lima-Papa"],
-        ["BA02", "Extinción", "**BA02-LP**", "Bomberos 02 Lima-Papa"]
+        [
+          "BA00",
+          "Coordinación",
+          "**BA00-HP**",
+          "Bomberos 00 Hotel-Papa"
+        ],
+        [
+          "BA01",
+          "Extinción",
+          "**BA01-LP**",
+          "Bomberos 01 Lima-Papa"
+        ],
+        [
+          "BA02",
+          "Extinción",
+          "**BA02-LP**",
+          "Bomberos 02 Lima-Papa"
+        ]
       ]
     },
     {
       "tipo": "tabla",
-      "titulo": "Medios terrestres",
-      "columnas": ["Código", "Pronunciación", "Tipo de medio"],
+      "titulo": "🚒 Medios terrestres",
+      "columnas": [
+        "Código",
+        "Pronunciación",
+        "Tipo de medio"
+      ],
       "filas": [
-        ["B1", "Bravo-1", "Brigada helitransportada tipo 1 (≥13 brigadistas, inc. mandos, en 1-2 HT)"],
-        ["B2", "Bravo-2", "Brigada helitransportada tipo 2 (8-12 brigadistas, inc. mandos, en 1-2 HT)"],
-        ["B3", "Bravo-3", "Brigada helitransportada tipo 3 (≤7 brigadistas, inc. mandos, en 1 HT)"],
-        ["R1", "Romeo-1", "Brigada terrestre tipo 1 (≥12 componentes, inc. mandos, en 1-2 vehículos)"],
-        ["R2", "Romeo-2", "Brigada terrestre tipo 2 (7 a 11 componentes, inc. mandos, en 1-2 vehículos)"],
-        ["R3", "Romeo-3", "Brigada terrestre tipo 3 (≤6 componentes, inc. mandos, en 1-2 vehículos)"],
-        ["C1", "Charlie-1", "Dotación autobomba tipo 1 (≥5.000 l)"],
-        ["C2", "Charlie-2", "Dotación autobomba tipo 2 (1.000 l – 5.000 l)"],
-        ["C3", "Charlie-3", "Dotación autobomba tipo 3 (≤1.000 l)"],
-        ["P", "Papa", "Maquinaria pesada"],
-        ["U", "Uniform", "Unidad de apoyo en el PMA"]
+        [
+          "B1",
+          "Bravo-1",
+          "Brigada helitransportada tipo 1 (≥13 brigadistas, inc. mandos, en 1-2 HT)"
+        ],
+        [
+          "B2",
+          "Bravo-2",
+          "Brigada helitransportada tipo 2 (8-12 brigadistas, inc. mandos, en 1-2 HT)"
+        ],
+        [
+          "B3",
+          "Bravo-3",
+          "Brigada helitransportada tipo 3 (≤7 brigadistas, inc. mandos, en 1 HT)"
+        ],
+        [
+          "R1",
+          "Romeo-1",
+          "Brigada terrestre tipo 1 (≥12 componentes, inc. mandos, en 1-2 vehículos)"
+        ],
+        [
+          "R2",
+          "Romeo-2",
+          "Brigada terrestre tipo 2 (7 a 11 componentes, inc. mandos, en 1-2 vehículos)"
+        ],
+        [
+          "R3",
+          "Romeo-3",
+          "Brigada terrestre tipo 3 (≤6 componentes, inc. mandos, en 1-2 vehículos)"
+        ],
+        [
+          "C1",
+          "Charlie-1",
+          "Dotación autobomba tipo 1 (≥5.000 l)"
+        ],
+        [
+          "C2",
+          "Charlie-2",
+          "Dotación autobomba tipo 2 (1.000 l – 5.000 l)"
+        ],
+        [
+          "C3",
+          "Charlie-3",
+          "Dotación autobomba tipo 3 (≤1.000 l)"
+        ],
+        [
+          "P",
+          "Papa",
+          "Maquinaria pesada"
+        ],
+        [
+          "U",
+          "Uniform",
+          "Unidad de apoyo en el PMA"
+        ]
       ]
     },
     {
       "tipo": "tabla",
-      "titulo": "Medios aéreos",
-      "columnas": ["Código", "Pronunciación", "Tipo de medio"],
+      "titulo": "🚁 Medios aéreos",
+      "columnas": [
+        "Código",
+        "Pronunciación",
+        "Tipo de medio"
+      ],
       "filas": [
-        ["K", "Kilo", "Helicóptero bombardero tipo 1 (>3.000 l)"],
-        ["M", "Mike", "Helicóptero bombardero tipo 2 (entre 1.000 y 3.000 l)"],
-        ["L", "Lima", "Helicóptero bombardero tipo 3 (<1.000 l)"],
-        ["FOCA", "Foca", "Avión anfibio tipo 1 (>3.500 l)"],
-        ["A", "Alfa", "Avión anfibio tipo 2 (≤3.500 l)"],
-        ["T", "Tango", "Avión de carga en tierra (≤3.500 l)"],
-        ["ACO", "ACO", "Aeronave de coordinación tipo 1 (avión)"],
-        ["H", "Hotel", "Aeronave de coordinación tipo 2 (helicóptero)"],
-        ["I", "India", "Aeronave pilotada por control remoto (RPAS)"]
+        [
+          "K",
+          "Kilo",
+          "Helicóptero bombardero tipo 1 (>3.000 l)"
+        ],
+        [
+          "M",
+          "Mike",
+          "Helicóptero bombardero tipo 2 (entre 1.000 y 3.000 l)"
+        ],
+        [
+          "L",
+          "Lima",
+          "Helicóptero bombardero tipo 3 (<1.000 l)"
+        ],
+        [
+          "FOCA",
+          "Foca",
+          "Avión anfibio tipo 1 (>3.500 l)"
+        ],
+        [
+          "A",
+          "Alfa",
+          "Avión anfibio tipo 2 (≤3.500 l)"
+        ],
+        [
+          "T",
+          "Tango",
+          "Avión de carga en tierra (≤3.500 l)"
+        ],
+        [
+          "ACO",
+          "ACO",
+          "Aeronave de coordinación tipo 1 (avión)"
+        ],
+        [
+          "H",
+          "Hotel",
+          "Aeronave de coordinación tipo 2 (helicóptero)"
+        ],
+        [
+          "I",
+          "India",
+          "Aeronave pilotada por control remoto (RPAS)"
+        ]
       ]
     },
     {
       "tipo": "tabla",
-      "titulo": "Puestos",
-      "columnas": ["Código", "Pronunciación", "Puesto"],
+      "titulo": "👨🏻‍🚒 Puestos",
+      "columnas": [
+        "Código",
+        "Pronunciación",
+        "Puesto"
+      ],
       "filas": [
-        ["D", "Delta", "Director técnico de extinción"],
-        ["S", "Sierra", "Jefe de sector"],
-        ["O", "Oscar", "Auxiliar de centro de recepción de medios"]
+        [
+          "D",
+          "Delta",
+          "Director técnico de extinción"
+        ],
+        [
+          "S",
+          "Sierra",
+          "Jefe de sector"
+        ],
+        [
+          "O",
+          "Oscar",
+          "Auxiliar de centro de recepción de medios"
+        ]
       ]
     },
     {
       "tipo": "tabla",
-      "titulo": "Administraciones",
-      "columnas": ["Código", "Administración"],
+      "titulo": "🇪🇸 Administraciones",
+      "columnas": [
+        "Código",
+        "Administración"
+      ],
       "filas": [
-        ["PAPA", "**Principado de Asturias**"],
-        ["ALFA", "Andalucía"],
-        ["ARAGÓN", "Aragón"],
-        ["BRAVO", "Islas Baleares"],
-        ["INDIA", "Islas Canarias"],
-        ["CHARLIE", "Cataluña"],
-        ["TANGO", "Cantabria"],
-        ["YANKEE", "Castilla y León"],
-        ["MANCHA", "Castilla-La Mancha"],
-        ["ECHO", "Extremadura"],
-        ["GOLF", "Galicia"],
-        ["DELTA", "Madrid"],
-        ["UNIFORM", "Región de Murcia"],
-        ["NOVEMBER", "Navarra"],
-        ["KILO", "Euskadi"],
-        ["SIERRA", "La Rioja"],
-        ["VÍCTOR", "Comunidad Valenciana"],
-        ["ZULÚ", "AGE (Administración General del Estado)"]
+        [
+          "PAPA",
+          "**Principado de Asturias**"
+        ],
+        [
+          "ALFA",
+          "Andalucía"
+        ],
+        [
+          "ARAGÓN",
+          "Aragón"
+        ],
+        [
+          "BRAVO",
+          "Islas Baleares"
+        ],
+        [
+          "INDIA",
+          "Islas Canarias"
+        ],
+        [
+          "CHARLIE",
+          "Cataluña"
+        ],
+        [
+          "TANGO",
+          "Cantabria"
+        ],
+        [
+          "YANKEE",
+          "Castilla y León"
+        ],
+        [
+          "MANCHA",
+          "Castilla-La Mancha"
+        ],
+        [
+          "ECHO",
+          "Extremadura"
+        ],
+        [
+          "GOLF",
+          "Galicia"
+        ],
+        [
+          "DELTA",
+          "Madrid"
+        ],
+        [
+          "UNIFORM",
+          "Región de Murcia"
+        ],
+        [
+          "NOVEMBER",
+          "Navarra"
+        ],
+        [
+          "KILO",
+          "Euskadi"
+        ],
+        [
+          "SIERRA",
+          "La Rioja"
+        ],
+        [
+          "VÍCTOR",
+          "Comunidad Valenciana"
+        ],
+        [
+          "ZULÚ",
+          "AGE (Administración General del Estado)"
+        ]
       ]
     },
     {
