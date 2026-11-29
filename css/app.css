@@ -168,3 +168,11 @@ mark { background: #FFE9A8; color: inherit; padding: 0 2px; border-radius: 3px; 
   body { font-size: 18px; }
   .vista { padding-top: 16px; }
 }
+
+@media (max-width: 600px) {
+  .bloque { padding: 14px 12px; }
+  table { font-size: 14.5px; }
+  th, td { padding: 9px 5px; }
+  td:first-child { white-space: normal; }
+  th { hyphens: manual; }
+}

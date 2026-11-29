@@ -107,8 +107,8 @@ o.append(f'<g transform="translate(40,{ly})" font-size="17" fill="#1F2933">'
          f'<rect x="0" y="0" width="110" height="64" rx="10" fill="#2F4A68"/>'
          f'<text x="55" y="34" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">10</text>'
          f'<text x="55" y="54" text-anchor="middle" font-size="12" fill="#fff">11 SD · 15 S</text>'
-         f'<text x="130" y="26">Número grande: canal <tspan font-weight="700">x0</tspan> del repetidor.</text>'
-         f'<text x="130" y="52">Debajo: <tspan font-weight="700">x1 semidúplex (SD)</tspan> y <tspan font-weight="700">x5 simplex (S)</tspan>. Mismo color = mismos canales.</text>'
+         f'<text x="130" y="26">Número grande: canal <tspan font-weight="700">CECOP</tspan> (acabado en 0).</text>'
+         f'<text x="130" y="52">Debajo: <tspan font-weight="700">semidúplex</tspan> (en 1, SD) y <tspan font-weight="700">simplex</tspan> (en 5, S). Mismo color = mismos canales.</text>'
          f'</g>')
 o.append(f'<text x="{W-30}" y="{HT-18}" text-anchor="end" font-size="13" fill="#6D6E71">Fuente: Infraestructura de red de radiocomunicaciones del SEPA (2-7-2026). Límites: es-atlas (IGN).</text>')
 o.append('</svg>')

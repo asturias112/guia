@@ -8,7 +8,7 @@
       "titulo": "📡 Mapa de repetidores",
       "src": "mapas/repetidores.svg",
       "alt": "Mapa de Asturias con los repetidores de radio del SEPA y sus canales",
-      "pie": "Número grande: canal **x0**. Debajo: **x1 semidúplex (SD)** y **x5 simplex (S)**. Mismo color = mismos canales."
+      "pie": "Número grande: canal **CECOP** (acabado en 0). Debajo: **semidúplex** (acabado en 1, SD) y **simplex** (acabado en 5, S). Mismo color = mismos canales."
     },
     {
       "tipo": "tabla",
@@ -16,108 +16,108 @@
       "columnas": [
         "Nº",
         "Repetidor",
-        "Zona",
-        "Semidúplex",
+        "CECOP",
+        "Semi­dúplex",
         "Simplex"
       ],
       "filas": [
         [
           "1",
           "P. Manteca",
-          "Belmonte",
-          "**10-14**",
-          "15-18"
+          "**10**",
+          "11",
+          "15"
         ],
         [
           "2",
           "Turbina",
-          "Llanes",
-          "**20-24**",
-          "25-28"
+          "**20**",
+          "21",
+          "25"
         ],
         [
           "3",
           "Sueve",
-          "Colunga",
-          "**30-34**",
-          "35-38"
+          "**30**",
+          "31",
+          "35"
         ],
         [
           "4",
           "Panchón",
-          "Allande",
-          "**40-44**",
-          "45-48"
+          "**40**",
+          "41",
+          "45"
         ],
         [
           "4",
           "Linares",
-          "Proaza",
-          "**40-44**",
-          "45-48"
+          "**40**",
+          "41",
+          "45"
         ],
         [
           "5",
           "Fario",
-          "Siero",
-          "**50-54**",
-          "55-58"
+          "**50**",
+          "51",
+          "55"
         ],
         [
           "6",
           "Taranes",
-          "Ponga",
-          "**60-64**",
-          "65-68"
+          "**60**",
+          "61",
+          "65"
         ],
         [
           "7",
           "Estoupo",
-          "Valdés",
-          "**70-74**",
-          "75-78"
+          "**70**",
+          "71",
+          "75"
         ],
         [
           "7",
           "Campusas",
-          "Mieres",
-          "**70-74**",
-          "75-78"
+          "**70**",
+          "71",
+          "75"
         ],
         [
           "8",
           "Bobia",
-          "Vegadeo",
-          "**80-84**",
-          "85-88"
+          "**80**",
+          "81",
+          "85"
         ],
         [
           "8",
           "Peña Mea",
-          "Laviana",
-          "**80-84**",
-          "85-88"
+          "**80**",
+          "81",
+          "85"
         ],
         [
           "9",
           "Peña Cuervo",
-          "C. de Narcea",
-          "**90-94**",
-          "95-98"
+          "**90**",
+          "91",
+          "95"
         ],
         [
           "11",
           "Gorfoli",
-          "Avilés",
-          "**110-114**",
-          "115-118"
+          "**110**",
+          "111",
+          "115"
         ],
         [
           "12",
           "Abedul",
-          "Cudillero",
-          "**120-124**",
-          "125-128"
+          "**120**",
+          "121",
+          "125"
         ]
       ]
     }
