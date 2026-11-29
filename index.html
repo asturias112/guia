@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SEPA Guía</title>
+  <meta name="description" content="Guía de consulta rápida de Bomberos de Asturias (SEPA): indicativos y procedimientos.">
+  <meta name="theme-color" content="#2F4A68">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="barra">
+    <button id="btn-atras" class="btn-atras" aria-label="Volver" hidden>‹</button>
+    <a href="#/" class="marca" aria-label="Inicio">
+      <span class="marca-sepa">SEPA</span><span class="marca-guia">Guía</span>
+    </a>
+    <span id="estado-red" class="estado-red" title="Estado de conexión"></span>
+  </header>
+
+  <div class="buscador">
+    <input id="buscar" type="search" placeholder="Buscar indicativo, procedimiento…" autocomplete="off" aria-label="Buscar">
+  </div>
+
+  <nav id="migas" class="migas" aria-label="Ruta"></nav>
+
+  <main id="vista" class="vista" tabindex="-1">
+    <p class="cargando">Cargando…</p>
+  </main>
+
+  <footer class="pie">
+    <span>Bomberos de Asturias · SEPA</span>
+    <span id="version"></span>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "titulo": "Indicativos SEPA",
+  "estado": "borrador",
+  "descripcion": "Indicativos de radio de Bomberos de Asturias.",
+  "bloques": [
+    {
+      "tipo": "aviso",
+      "titulo": "Borrador a validar",
+      "texto": [
+        "Datos tomados de la lista de indicativos usada en el bot de reporte de campo. Falta cargar el documento oficial del sistema de indicativos del SEPA."
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Parques",
+      "columnas": ["Indicativo", "Función", "Dónde"],
+      "filas": [
+        ["JT", "Jefe de turno", "Todos los parques"],
+        ["B1 – B5", "Bomberos", "Todos los parques"],
+        ["B6 – B10", "Bomberos", "Solo parques grandes"]
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "Jefatura",
+      "columnas": ["Indicativo", "Función"],
+      "filas": [
+        ["JZ", "Jefe de zona (uno por zona)"],
+        ["JS 1 / JS 2", "Jefe supervisor"],
+        ["—", "Jefa de Área"],
+        ["—", "Técnico Bomberos 1 / 2"]
+      ]
+    }
+  ]
+}

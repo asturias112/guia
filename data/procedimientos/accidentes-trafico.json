@@ -1,0 +1,7 @@
+{
+  "titulo": "Accidentes de tráfico",
+  "estado": "pendiente",
+  "bloques": [
+    { "tipo": "pendiente", "texto": "Pendiente de cargar los esquemas del procedimiento." }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "titulo": "Indicativos RD 38/2026",
+  "estado": "pendiente",
+  "descripcion": "Indicativos unívocos para incendios forestales según el Anexo III del RD 38/2026.",
+  "bloques": [
+    { "tipo": "pendiente", "texto": "Pendiente de cargar la tabla del **Anexo III del RD 38/2026**." }
+  ],
+  "fuente": "Real Decreto 38/2026, Anexo III"
+}

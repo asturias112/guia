@@ -1,0 +1,57 @@
+{
+  "categorias": [
+    {
+      "id": "indicativos",
+      "titulo": "Indicativos",
+      "descripcion": "Indicativos de radio del SEPA y del RD 38/2026",
+      "icono": "📻",
+      "items": [
+        {
+          "id": "sepa",
+          "titulo": "Indicativos SEPA",
+          "descripcion": "Sistema propio de Bomberos de Asturias",
+          "icono": "🚒",
+          "estado": "borrador",
+          "archivo": "data/indicativos/sepa.json"
+        },
+        {
+          "id": "rd-38-2026",
+          "titulo": "RD 38/2026",
+          "descripcion": "Indicativos unívocos en incendios forestales (Anexo III)",
+          "icono": "🌲",
+          "estado": "pendiente",
+          "archivo": "data/indicativos/rd-38-2026.json"
+        }
+      ]
+    },
+    {
+      "id": "procedimientos",
+      "titulo": "Procedimientos",
+      "descripcion": "Esquemas de actuación de los procedimientos operativos",
+      "icono": "📋",
+      "items": [
+        {
+          "id": "incendios-estructurales",
+          "titulo": "Incendios estructurales",
+          "icono": "🏠",
+          "estado": "pendiente",
+          "archivo": "data/procedimientos/incendios-estructurales.json"
+        },
+        {
+          "id": "incendios-forestales",
+          "titulo": "Incendios forestales",
+          "icono": "🔥",
+          "estado": "pendiente",
+          "archivo": "data/procedimientos/incendios-forestales.json"
+        },
+        {
+          "id": "accidentes-trafico",
+          "titulo": "Accidentes de tráfico",
+          "icono": "🚗",
+          "estado": "pendiente",
+          "archivo": "data/procedimientos/accidentes-trafico.json"
+        }
+      ]
+    }
+  ]
+}
