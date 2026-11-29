@@ -91,21 +91,24 @@ for n, nom, zona, lat, lon, sd, sx, (dx, dy) in REP:
     x, y = xy(lon, lat)
     lx, ly = x + dx, y + dy
     col = COL[n]
-    w = 178 if len(sd) > 5 else 150
+    base = int(sd.split('-')[0])          # canal x0
+    c0, c1, c5 = base, base + 1, base + 5  # x0 grande; x1 semidúplex y x5 simplex debajo
+    w = 150 if base >= 100 else 136
     o.append(f'<g transform="translate({lx:.0f},{ly:.0f})">'
-             f'<rect x="{-w/2}" y="-38" width="{w}" height="76" rx="12" fill="{col}" stroke="#fff" stroke-width="3"/>'
-             f'<text y="-15" text-anchor="middle" font-size="15" fill="#fff" opacity=".95">{n} · {nom}</text>'
-             f'<text y="17" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">{sd}</text>'
-             f'<text y="33" text-anchor="middle" font-size="12" fill="#fff" opacity=".9">simplex {sx}</text>'
+             f'<rect x="{-w/2}" y="-44" width="{w}" height="92" rx="12" fill="{col}" stroke="#fff" stroke-width="3"/>'
+             f'<text y="-24" text-anchor="middle" font-size="14" fill="#fff" opacity=".95">{n} · {nom}</text>'
+             f'<text y="18" text-anchor="middle" font-size="44" font-weight="700" fill="#fff">{c0}</text>'
+             f'<text y="39" text-anchor="middle" font-size="14" fill="#fff"><tspan font-weight="700">{c1}</tspan> SD · <tspan font-weight="700">{c5}</tspan> S</text>'
              f'</g>')
 
 # Leyenda
 ly = PAD_TOP + H + 30
 o.append(f'<g transform="translate(40,{ly})" font-size="17" fill="#1F2933">'
-         f'<rect x="0" y="0" width="120" height="56" rx="10" fill="#2F4A68"/>'
-         f'<text x="60" y="34" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">10-14</text>'
-         f'<text x="140" y="24">Número grande: canales <tspan font-weight="700">semidúplex</tspan> (por el repetidor).</text>'
-         f'<text x="140" y="48">Debajo: canales <tspan font-weight="700">simplex</tspan> (directo, sin repetidor). Mismo color = mismos canales.</text>'
+         f'<rect x="0" y="0" width="110" height="64" rx="10" fill="#2F4A68"/>'
+         f'<text x="55" y="34" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">10</text>'
+         f'<text x="55" y="54" text-anchor="middle" font-size="12" fill="#fff">11 SD · 15 S</text>'
+         f'<text x="130" y="26">Número grande: canal <tspan font-weight="700">x0</tspan> del repetidor.</text>'
+         f'<text x="130" y="52">Debajo: <tspan font-weight="700">x1 semidúplex (SD)</tspan> y <tspan font-weight="700">x5 simplex (S)</tspan>. Mismo color = mismos canales.</text>'
          f'</g>')
 o.append(f'<text x="{W-30}" y="{HT-18}" text-anchor="end" font-size="13" fill="#6D6E71">Fuente: Infraestructura de red de radiocomunicaciones del SEPA (2-7-2026). Límites: es-atlas (IGN).</text>')
 o.append('</svg>')

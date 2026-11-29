@@ -8,27 +8,117 @@
       "titulo": "📡 Mapa de repetidores",
       "src": "mapas/repetidores.svg",
       "alt": "Mapa de Asturias con los repetidores de radio del SEPA y sus canales",
-      "pie": "Número grande: canales **semidúplex** (por repetidor). Debajo: **simplex** (directo). Mismo color = mismos canales."
+      "pie": "Número grande: canal **x0**. Debajo: **x1 semidúplex (SD)** y **x5 simplex (S)**. Mismo color = mismos canales."
     },
     {
       "tipo": "tabla",
       "titulo": "Canales por repetidor",
-      "columnas": ["Nº", "Repetidor", "Zona", "Semidúplex", "Simplex"],
+      "columnas": [
+        "Nº",
+        "Repetidor",
+        "Zona",
+        "Semidúplex",
+        "Simplex"
+      ],
       "filas": [
-        ["1", "P. Manteca", "Belmonte", "**10-14**", "15-18"],
-        ["2", "Turbina", "Llanes", "**20-24**", "25-28"],
-        ["3", "Sueve", "Colunga", "**30-34**", "35-38"],
-        ["4", "Panchón", "Allande", "**40-44**", "45-48"],
-        ["4", "Linares", "Proaza", "**40-44**", "45-48"],
-        ["5", "Fario", "Siero", "**50-54**", "55-58"],
-        ["6", "Taranes", "Ponga", "**60-64**", "65-68"],
-        ["7", "Estoupo", "Valdés", "**70-74**", "75-78"],
-        ["7", "Campusas", "Mieres", "**70-74**", "75-78"],
-        ["8", "Bobia", "Vegadeo", "**80-84**", "85-88"],
-        ["8", "Peña Mea", "Laviana", "**80-84**", "85-88"],
-        ["9", "Peña Cuervo", "C. de Narcea", "**90-94**", "95-98"],
-        ["11", "Gorfoli", "Avilés", "**110-114**", "115-118"],
-        ["12", "Abedul", "Cudillero", "**120-124**", "125-128"]
+        [
+          "1",
+          "P. Manteca",
+          "Belmonte",
+          "**10-14**",
+          "15-18"
+        ],
+        [
+          "2",
+          "Turbina",
+          "Llanes",
+          "**20-24**",
+          "25-28"
+        ],
+        [
+          "3",
+          "Sueve",
+          "Colunga",
+          "**30-34**",
+          "35-38"
+        ],
+        [
+          "4",
+          "Panchón",
+          "Allande",
+          "**40-44**",
+          "45-48"
+        ],
+        [
+          "4",
+          "Linares",
+          "Proaza",
+          "**40-44**",
+          "45-48"
+        ],
+        [
+          "5",
+          "Fario",
+          "Siero",
+          "**50-54**",
+          "55-58"
+        ],
+        [
+          "6",
+          "Taranes",
+          "Ponga",
+          "**60-64**",
+          "65-68"
+        ],
+        [
+          "7",
+          "Estoupo",
+          "Valdés",
+          "**70-74**",
+          "75-78"
+        ],
+        [
+          "7",
+          "Campusas",
+          "Mieres",
+          "**70-74**",
+          "75-78"
+        ],
+        [
+          "8",
+          "Bobia",
+          "Vegadeo",
+          "**80-84**",
+          "85-88"
+        ],
+        [
+          "8",
+          "Peña Mea",
+          "Laviana",
+          "**80-84**",
+          "85-88"
+        ],
+        [
+          "9",
+          "Peña Cuervo",
+          "C. de Narcea",
+          "**90-94**",
+          "95-98"
+        ],
+        [
+          "11",
+          "Gorfoli",
+          "Avilés",
+          "**110-114**",
+          "115-118"
+        ],
+        [
+          "12",
+          "Abedul",
+          "Cudillero",
+          "**120-124**",
+          "125-128"
+        ]
       ]
     }
   ],
