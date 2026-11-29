@@ -20,6 +20,16 @@
     },
     {
       "tipo": "tabla",
+      "titulo": "Medios aéreos del SEPA",
+      "columnas": ["Aeronave", "Misión", "Indicativo", "Pronunciación"],
+      "filas": [
+        ["BA00", "Coordinación", "**BA00-HP**", "Bomberos 00 Hotel-Papa"],
+        ["BA01", "Extinción", "**BA01-LP**", "Bomberos 01 Lima-Papa"],
+        ["BA02", "Extinción", "**BA02-LP**", "Bomberos 02 Lima-Papa"]
+      ]
+    },
+    {
+      "tipo": "tabla",
       "titulo": "Medios terrestres",
       "columnas": ["Código", "Pronunciación", "Tipo de medio"],
       "filas": [
