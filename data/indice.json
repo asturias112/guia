@@ -42,22 +42,25 @@
           "id": "incendios-estructurales",
           "titulo": "Incendios estructurales",
           "icono": "🏠",
-          "estado": "pendiente",
-          "archivo": "data/procedimientos/incendios-estructurales.json"
+          "estado": "vigente",
+          "archivo": "data/procedimientos/incendios-estructurales.json",
+          "descripcion": "PTS 02 · 6 fases"
         },
         {
           "id": "incendios-forestales",
           "titulo": "Incendios forestales",
           "icono": "🔥",
-          "estado": "pendiente",
-          "archivo": "data/procedimientos/incendios-forestales.json"
+          "estado": "vigente",
+          "archivo": "data/procedimientos/incendios-forestales.json",
+          "descripcion": "PTS 01 · 6 fases"
         },
         {
           "id": "accidentes-trafico",
           "titulo": "Accidentes de tráfico",
           "icono": "🚗",
-          "estado": "pendiente",
-          "archivo": "data/procedimientos/accidentes-trafico.json"
+          "estado": "vigente",
+          "archivo": "data/procedimientos/accidentes-trafico.json",
+          "descripcion": "PTS 03 · 7 fases"
         }
       ]
     }

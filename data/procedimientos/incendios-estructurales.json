@@ -1,7 +1,176 @@
 {
   "titulo": "Incendios estructurales",
-  "estado": "pendiente",
+  "estado": "vigente",
+  "descripcion": "Fases de la intervención según el PTS 02.",
   "bloques": [
-    { "tipo": "pendiente", "texto": "Pendiente de cargar los esquemas del procedimiento." }
-  ]
+    {
+      "tipo": "fases",
+      "fases": [
+        {
+          "n": 1,
+          "titulo": "Recepción y movilización",
+          "pasos": [
+            {
+              "quien": "Jefe de turno",
+              "n": 1,
+              "titulo": "Recepción aviso",
+              "puntos": [
+                "Toma de datos (localización, accesos, víctimas, magnitud, riesgos).",
+                "Confirmar activación de otros recursos.",
+                "Confirmar con 112 medios a movilizar."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 2,
+              "titulo": "Trayecto de ida",
+              "puntos": [
+                "JT mantendrá contacto con el 112, recabando nueva información que pudiera surgir durante el trayecto de ida a la emergencia."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "titulo": "Llegada a la emergencia",
+          "pasos": [
+            {
+              "quien": "Jefe de turno",
+              "n": 3,
+              "titulo": "Informe parabrisas",
+              "puntos": [
+                "A la llegada a la emergencia, el jefe de turno confirmará la misma a la sala del 112, indicando asimismo un breve informe de situación (**informe parabrisas**) «estoy/veo», comunicando la situación del siniestro y solicitando más medios en caso necesario."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 4,
+              "titulo": "Posicionamiento vehículos",
+              "puntos": [
+                "Garantizar protección y operatividad.",
+                "Reservar espacio para **AEA** (prioritario).",
+                "Prever incorporación nuevos vehículos."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "titulo": "Valoración exterior 360",
+          "pasos": [
+            {
+              "quien": "Mando operativo",
+              "n": 5,
+              "titulo": "Valoración 360º",
+              "puntos": [
+                "Valoración exterior, recabar información (FFCCS, vecinos, familiares).",
+                "Víctimas, accesos, riesgos inminentes.",
+                "Zonificar.",
+                "**PLAN DE SEGURIDAD**"
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 6,
+              "titulo": "Plan de seguridad",
+              "puntos": [
+                "Colocación de EPI adecuado.",
+                "Ayuda a JT en tareas de seguridad inicial (zonificación, riesgos inminentes, cortes de suministros exteriores).",
+                "Preparar material para primeras acciones (acciones inmediatas)."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "titulo": "Rescates y riesgos inminentes",
+          "pasos": [
+            {
+              "quien": "Jefe de turno",
+              "n": 5,
+              "titulo": "Valoración interior",
+              "puntos": [
+                "Acceso (acompañado) para valoración situación interior.",
+                "Confinar zonas de incendio (sectores).",
+                "Valoración estructural.",
+                "Decidir **PLAN DE OPERACIONES**."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 6,
+              "titulo": "Acciones inmediatas",
+              "puntos": [
+                "Según lo establecido por el JT.",
+                "Si procede, rescate por fachada con AEA.",
+                "Si procede, evacuación o confinamiento.",
+                "Control de riesgos inminentes.",
+                "Si procede, ablandado.",
+                "Preparación tendidos.",
+                "Preparación ventilador."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "titulo": "Control propagación y extinción",
+          "pasos": [
+            {
+              "quien": "Jefe de turno / Mando",
+              "n": 7,
+              "titulo": "Seguimiento y reevaluación",
+              "puntos": [
+                "Evaluación continua de la situación, estado personal, control aire, etc.",
+                "Corregir Plan de Operaciones en caso necesario.",
+                "Relevos, logística, etc."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 8,
+              "titulo": "Control / extinción",
+              "puntos": [
+                "Según lo establecido por el JT.",
+                "Control de humos y gases.",
+                "Evitar propagación interior / exterior.",
+                "En el exterior, preparación de material, abastecimientos, zona de ERA para relevos, etc."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "titulo": "Restitución de la normalidad",
+          "pasos": [
+            {
+              "quien": "Jefe de turno / Mando",
+              "n": 9,
+              "titulo": "Evaluación final",
+              "puntos": [
+                "Evaluación estructural.",
+                "Evaluación riesgo de reignición y gases de la combustión.",
+                "Toma de datos para parte."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 10,
+              "titulo": "Desescombro",
+              "puntos": [
+                "Ventilación post incendio.",
+                "Estabilización estructural.",
+                "Desescombro para eliminación de puntos calientes.",
+                "Medición de gases.",
+                "Señalización y/o precinto.",
+                "Revisión post incendio (2 h)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fuente": "PTS 02 Incendios estructurales, esquema de fases (págs. 16-17 del PDF)",
+  "actualizado": "29/11/2026"
 }

@@ -1,7 +1,174 @@
 {
   "titulo": "Incendios forestales",
-  "estado": "pendiente",
+  "estado": "vigente",
+  "descripcion": "Fases de la intervención según el PTS 01.",
   "bloques": [
-    { "tipo": "pendiente", "texto": "Pendiente de cargar los esquemas del procedimiento." }
-  ]
+    {
+      "tipo": "fases",
+      "fases": [
+        {
+          "n": 1,
+          "titulo": "Recepción y movilización",
+          "pasos": [
+            {
+              "quien": "Jefe de turno",
+              "n": 1,
+              "titulo": "Recepción aviso",
+              "puntos": [
+                "Toma de datos (localización, accesos, víctimas, magnitud, riesgos).",
+                "Confirmar activación de otros recursos.",
+                "Confirmar con 112 medios a movilizar."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 2,
+              "titulo": "Trayecto de ida",
+              "puntos": [
+                "JT mantendrá contacto con el 112, recabando nueva información que pudiera surgir durante el trayecto de ida a la emergencia."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "titulo": "Llegada a la emergencia",
+          "pasos": [
+            {
+              "quien": "Responsable intervención",
+              "n": 3,
+              "titulo": "Informe parabrisas",
+              "puntos": [
+                "A la llegada a la emergencia, el jefe de turno confirmará la misma a la sala del 112, indicando asimismo un breve informe de situación (**informe parabrisas**) «estoy/veo», comunicando la situación del siniestro y solicitando más medios en caso necesario.",
+                "Obtener y compartir **coordenadas**."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 4,
+              "titulo": "Posicionamiento vehículos",
+              "puntos": [
+                "Lugar no afectado previsible por incendio. Seguridad y operatividad.",
+                "Siempre en **posición de salida**."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "titulo": "Valoración exterior 360",
+          "pasos": [
+            {
+              "quien": "Responsable intervención",
+              "n": 5,
+              "titulo": "Valoración inicial",
+              "puntos": [
+                "Valores amenazados.",
+                "Seguridad intervinientes y población.",
+                "Comportamiento del fuego.",
+                "Evolución previsible.",
+                "Topografía, accesos, vías de escape.",
+                "Condiciones meteorológicas.",
+                "**IGP**",
+                "**PLAN DE SEGURIDAD (OACEL)**"
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 6,
+              "titulo": "Plan de seguridad (OACEL)",
+              "puntos": [
+                "Colocación de EPI adecuado.",
+                "Confirmar comunicaciones.",
+                "Ayuda a JT en tareas de valoración inicial.",
+                "Preparar material para primeras acciones (acciones inmediatas)."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "titulo": "Acciones inmediatas. Riesgos inminentes",
+          "pasos": [
+            {
+              "quien": "Responsable intervención",
+              "n": 5,
+              "titulo": "Plan de operaciones",
+              "puntos": [
+                "Valorar estrategia y táctica más adecuada.",
+                "Determinar tipo de ataque inicial.",
+                "Determinar suficiencia de medios.",
+                "Transmitir **Plan** a intervinientes."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 6,
+              "titulo": "Plan de operaciones",
+              "puntos": [
+                "Según lo establecido por Responsable.",
+                "Velar por la seguridad personal y de los demás intervinientes.",
+                "Conocer y comprender el Plan de Operaciones. Consultar en caso de duda.",
+                "Atención continua a la evolución del incendio, comunicando cualquier situación que requiera tomar nuevas medidas (**OACEL**)."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "titulo": "Control propagación y extinción",
+          "pasos": [
+            {
+              "quien": "Responsable intervención",
+              "n": 7,
+              "titulo": "Seguimiento y reevaluación",
+              "puntos": [
+                "Evaluación continua de la situación, estado personal, etc. Recalcular **IGP**.",
+                "Corregir Plan de Operaciones en caso necesario. Escalar a Primer Ataque / Ataque ampliado en caso necesario.",
+                "Relevos, logística, etc."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 8,
+              "titulo": "Control / extinción",
+              "puntos": [
+                "Según lo establecido en el Plan.",
+                "Velar por la seguridad personal y de los demás intervinientes.",
+                "Conocer y comprender el Plan de Operaciones. Consultar en caso de duda.",
+                "Atención continua a la evolución del incendio, comunicando cualquier situación que requiera tomar nuevas medidas (**OACEL**)."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "titulo": "Restitución de la normalidad",
+          "pasos": [
+            {
+              "quien": "Responsable intervención",
+              "n": 9,
+              "titulo": "Liquidación y vigilancia",
+              "puntos": [
+                "Evaluación riesgo de reproducción.",
+                "Planificar tareas de remate/liquidación.",
+                "Determinar necesidad de vigilancia/revisión posterior.",
+                "Toma de datos para parte."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 10,
+              "titulo": "Liquidación y vigilancia",
+              "puntos": [
+                "Según lo establecido por Responsable."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fuente": "PTS 01 Incendios forestales v2, esquema de fases (págs. 22-23 del PDF)",
+  "actualizado": "29/11/2026"
 }

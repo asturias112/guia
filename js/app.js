@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '0.3.1';
+  var VERSION = '0.4.0';
   var vista = document.getElementById('vista');
   var migas = document.getElementById('migas');
   var buscar = document.getElementById('buscar');
@@ -81,6 +81,20 @@
           '<img src="' + esc(b.src) + '" alt="' + esc(b.alt || b.titulo || 'Esquema') + '" loading="lazy" data-zoom>' +
           (b.pie ? '<figcaption>' + fmt(b.pie) + '</figcaption>' : '') +
           '</figure></section>';
+      case 'fases':
+        return '<section class="fases">' + (b.fases || []).map(function (f, i, todas) {
+          return '<div class="fase">' +
+            '<div class="fase-cab"><span class="fase-n">' + esc(f.n) + '</span><span class="fase-tit">' + esc(f.titulo) + '</span></div>' +
+            '<div class="pasos-fase">' + (f.pasos || []).map(function (p) {
+              var dot = /^dotaci/i.test(p.quien);
+              return '<div class="paso' + (dot ? ' dotacion' : ' mando') + '">' +
+                '<div class="paso-quien">' + esc(p.quien) + '</div>' +
+                '<div class="paso-tit">' + (p.n != null ? '<span class="paso-n">' + esc(p.n) + '</span>' : '') + esc(p.titulo) + '</div>' +
+                '<ul>' + (p.puntos || []).map(function (t) { return '<li>' + fmt(t) + '</li>'; }).join('') + '</ul>' +
+                '</div>';
+            }).join('') + '</div></div>' +
+            (i < todas.length - 1 ? '<div class="fase-flecha" aria-hidden="true">▼</div>' : '');
+        }).join('') + '</section>';
       case 'pendiente':
         return '<div class="pendiente-caja">' + fmt(b.texto || 'Contenido pendiente de cargar.') + '</div>';
       default:
@@ -94,6 +108,10 @@
       partes.push(b.titulo);
       partes = partes.concat(b.texto || [], b.pasos || [], b.elementos || [], b.columnas || [], b.pie || '');
       (b.filas || []).forEach(function (fila) { partes = partes.concat(fila); });
+      (b.fases || []).forEach(function (f) {
+        partes.push(f.titulo);
+        (f.pasos || []).forEach(function (p) { partes = partes.concat(p.quien, p.titulo, p.puntos || []); });
+      });
     });
     return norm(partes.join(' '));
   }

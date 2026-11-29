@@ -1,7 +1,165 @@
 {
   "titulo": "Accidentes de tráfico",
-  "estado": "pendiente",
+  "estado": "vigente",
+  "descripcion": "Fases de la intervención según el PTS 03.",
   "bloques": [
-    { "tipo": "pendiente", "texto": "Pendiente de cargar los esquemas del procedimiento." }
-  ]
+    {
+      "tipo": "fases",
+      "fases": [
+        {
+          "n": 1,
+          "titulo": "Recepción y movilización",
+          "pasos": [
+            {
+              "quien": "Jefe de turno",
+              "n": 1,
+              "titulo": "Recepción aviso",
+              "puntos": [
+                "Toma de datos (localización, accesos, víctimas, magnitud, riesgos).",
+                "Confirmar activación de otros recursos.",
+                "Confirmar con 112 medios a movilizar."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 2,
+              "titulo": "Trayecto de ida",
+              "puntos": [
+                "JT mantendrá contacto con el 112, recabando nueva información que pudiera surgir durante el trayecto de ida a la emergencia."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "titulo": "Llegada a la emergencia",
+          "pasos": [
+            {
+              "quien": "Jefe de turno",
+              "n": 3,
+              "titulo": "Informe parabrisas",
+              "puntos": [
+                "A la llegada a la emergencia, el jefe de turno confirmará la misma a la sala del 112, indicando asimismo un breve informe de situación (**informe parabrisas**) «estoy/veo», comunicando la situación del siniestro y solicitando más medios en caso necesario."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 4,
+              "titulo": "Posicionamiento vehículos",
+              "puntos": [
+                "Garantizar protección de la escena.",
+                "Proteger con **BUP** zona más expuesta.",
+                "Prever incorporación nuevos vehículos."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "titulo": "Valoración entorno + víctima",
+          "pasos": [
+            {
+              "quien": "Mando operativo",
+              "n": 5,
+              "titulo": "Valoración 360º",
+              "puntos": [
+                "Valoración exterior, perimetral, verificar riesgos inminentes.",
+                "Valorar si el entorno es seguro / inseguro.",
+                "Valoración estado de víctimas.",
+                "**PLAN DE SEGURIDAD**"
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 6,
+              "titulo": "Plan de seguridad",
+              "puntos": [
+                "Colocación de EPI adecuado.",
+                "Señalización (en ausencia de GC).",
+                "Tareas de seguridad inicial (iluminación, riesgos inminentes).",
+                "Preparar material para primeras acciones (acciones inmediatas)."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "titulo": "Estabilización",
+          "pasos": [
+            {
+              "quien": "Jefe de turno / Mando · fases 4, 5 y 6",
+              "n": 7,
+              "titulo": "Plan de operaciones / dirección y supervisión de acciones",
+              "puntos": [
+                "Con la información de la valoración y las circunstancias presentes, decidir **PLAN DE EXCARCELACIÓN** → comunicarlo.",
+                "Supervisar, dirigir y coordinar todas las acciones a ejecutar por los intervinientes.",
+                "En caso de un cambio de las circunstancias, reevaluar y corregir las acciones."
+              ]
+            },
+            {
+              "quien": "Dotación",
+              "n": 8,
+              "titulo": "Estabilización / seguridad",
+              "puntos": [
+                "Asegurar vehículos en posición inestable.",
+                "Impedir movimientos del vehículo.",
+                "Retirar llaves del contacto.",
+                "Desembornado de baterías.",
+                "Protección de airbags.",
+                "Prevención de incendios."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "titulo": "Abordaje / excarcelación",
+          "pasos": [
+            {
+              "quien": "Dotación",
+              "n": 9,
+              "titulo": "Abordaje / excarcelación",
+              "puntos": [
+                "Crear un hueco de acceso seguro para los sanitarios.",
+                "En ausencia de SAMU, prestar primeros auxilios según **XABCDE**.",
+                "Ejecutar las tareas del Plan de Excarcelación establecido por JT."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "titulo": "Extracción",
+          "pasos": [
+            {
+              "quien": "Dotación",
+              "n": 10,
+              "titulo": "Extracción",
+              "puntos": [
+                "Según lo establecido por el JT en el Plan de Excarcelación.",
+                "En colaboración con SAMU, manteniendo siempre el **eje espinal alineado** (cabeza-cuello-tronco)."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "titulo": "Restitución de la normalidad",
+          "pasos": [
+            {
+              "quien": "JT · Dotación",
+              "n": null,
+              "titulo": "Labores finales",
+              "puntos": [
+                "Toma de datos.",
+                "Despeje de la calzada."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fuente": "PTS 03 Rescate en accidentes de tráfico, esquema de fases (págs. 13-14 del PDF)",
+  "actualizado": "29/11/2026"
 }
