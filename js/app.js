@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '0.1.0';
+  var VERSION = '0.2.0';
   var vista = document.getElementById('vista');
   var migas = document.getElementById('migas');
   var buscar = document.getElementById('buscar');
@@ -108,7 +108,8 @@
 
   function tarjeta(href, ico, nom, des, estado, grande) {
     return '<a class="tarjeta' + (grande ? ' grande' : '') + '" href="' + href + '">' +
-      '<span class="ico">' + esc(ico || '•') + '</span>' +
+      '<span class="ico">' + (/\.(svg|png|jpg|webp)$/i.test(ico || '')
+        ? '<img src="' + esc(ico) + '" alt="">' : esc(ico || '•')) + '</span>' +
       '<span class="txt"><span class="nom">' + esc(nom) + etiqueta(estado) + '</span>' +
       (des ? '<span class="des">' + esc(des) + '</span>' : '') + '</span>' +
       '<span class="flecha">›</span></a>';

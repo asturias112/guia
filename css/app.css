@@ -37,9 +37,10 @@ body {
   padding: calc(env(safe-area-inset-top) + 10px) 16px 10px;
   border-bottom: 4px solid var(--rojo);
 }
-.marca { color: #fff; text-decoration: none; font-size: 22px; letter-spacing: .5px; flex: 1; }
-.marca-sepa { font-weight: 700; }
-.marca-guia { font-weight: 400; margin-left: 6px; opacity: .85; }
+.marca { color: #fff; text-decoration: none; font-size: 22px; letter-spacing: .5px; flex: 1; display: flex; align-items: center; gap: 10px; }
+.logos { display: flex; align-items: center; gap: 2px; flex: none; }
+.logos img { height: 48px; width: auto; display: block; }
+.marca-guia { font-weight: 700; padding-left: 10px; border-left: 1px solid rgba(255,255,255,.35); }
 .btn-atras {
   width: 44px; height: 44px; border: 0; border-radius: 10px;
   background: rgba(255,255,255,.14); color: #fff; font-size: 30px; line-height: 1;
@@ -80,7 +81,11 @@ p.sub { margin: 0 0 16px; color: var(--gris); font-size: 15px; }
 }
 .tarjeta:active { background: var(--azul-claro); }
 .tarjeta .ico { font-size: 30px; width: 40px; text-align: center; flex: none; }
+.tarjeta .ico img { width: 40px; height: 40px; display: block; }
+.tarjeta.grande .ico { width: 64px; }
+.tarjeta.grande .ico img { width: 64px; height: 64px; }
 .tarjeta .txt { flex: 1; }
+.tarjeta .nom, .tarjeta .des { display: block; }
 .tarjeta .nom { font-weight: 700; font-size: 18px; color: var(--azul-osc); }
 .tarjeta .des { font-size: 14px; color: var(--gris); margin-top: 2px; }
 .tarjeta .flecha { color: var(--gris); font-size: 24px; }

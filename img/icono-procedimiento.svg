@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Procedimiento: engranaje + línea de pasos con flecha -->
+  <g fill="#2F4A68">
+    <path d="M22 4h6l1 5a13 13 0 0 1 3.4 1.4l4.3-2.8 4.2 4.2-2.8 4.3A13 13 0 0 1 39.5 20l5 1v6l-5 1a13 13 0 0 1-1.4 3.4l2.8 4.3-4.2 4.2-4.3-2.8A13 13 0 0 1 29 39.5l-1 5h-6l-1-5a13 13 0 0 1-3.4-1.4l-4.3 2.8-4.2-4.2 2.8-4.3A13 13 0 0 1 10.5 28l-5-1v-6l5-1a13 13 0 0 1 1.4-3.4L9.1 12.3l4.2-4.2 4.3 2.8A13 13 0 0 1 21 9.5z"/>
+  </g>
+  <circle cx="25" cy="24" r="6.5" fill="#fff"/>
+  <!-- línea de pasos -->
+  <path d="M6 56h44" stroke="#2F4A68" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M48 50l9 6-9 6z" fill="#C8102E"/>
+  <circle cx="10" cy="56" r="5" fill="#fff" stroke="#2F4A68" stroke-width="3"/>
+  <circle cx="24" cy="56" r="5" fill="#fff" stroke="#2F4A68" stroke-width="3"/>
+  <circle cx="38" cy="56" r="5" fill="#2F4A68"/>
+  <path d="M45 24h9v17" fill="none" stroke="#2F4A68" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 5.5"/>
+  <path d="M49.5 41h9L54 48z" fill="#2F4A68"/>
+</svg>

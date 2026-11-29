@@ -4,7 +4,7 @@
       "id": "indicativos",
       "titulo": "Indicativos",
       "descripcion": "Indicativos de radio del SEPA y del RD 38/2026",
-      "icono": "📻",
+      "icono": "img/icono-portofono.svg",
       "items": [
         {
           "id": "sepa",
@@ -28,7 +28,7 @@
       "id": "procedimientos",
       "titulo": "Procedimientos",
       "descripcion": "Esquemas de actuación de los procedimientos operativos",
-      "icono": "📋",
+      "icono": "img/icono-procedimiento.svg",
       "items": [
         {
           "id": "incendios-estructurales",
