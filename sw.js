@@ -2,12 +2,12 @@
    Estrategia: red primero y, si no hay conexión, lo último guardado.
    Así el contenido se actualiza solo cuando hay red y la guía sigue
    funcionando en zonas sin cobertura. Subir CACHE al cambiar la estructura. */
-var CACHE = 'sepa-guia-v8';
+var CACHE = 'sepa-guia-v9';
 var BASE = [
   './',
   'index.html',
-  'css/app.css?v=0.5.1',
-  'js/app.js?v=0.5.1',
+  'css/app.css?v=0.5.2',
+  'js/app.js?v=0.5.2',
   'manifest.webmanifest',
   'icons/icon.svg',
   'img/logo-sepa.png',
@@ -18,11 +18,28 @@ var BASE = [
   'icons/icon-512.png',
   'data/indice.json',
   'mapas/repetidores.svg',
-  'mapas/parques.svg'
+  'mapas/parques.svg',
+  'img/cascos/casco-amarillo.png',
+  'img/cascos/casco-azul.png',
+  'img/cascos/casco-blanco.png',
+  'img/cascos/casco-plateado.png',
+  'img/cascos/casco-rojo.png'
 ];
 
+// Guarda también todas las fichas del índice, para que la guía funcione sin
+// cobertura desde la primera apertura. Las fichas nuevas entran solas.
+function guardarFichas(c) {
+  return c.match('data/indice.json').then(function (r) { return r.json(); }).then(function (ind) {
+    var rutas = [];
+    ind.categorias.forEach(function (cat) {
+      (cat.items || []).forEach(function (it) { if (it.archivo) rutas.push(it.archivo); });
+    });
+    return c.addAll(rutas);
+  });
+}
+
 self.addEventListener('install', function (e) {
-  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(BASE); }).then(function () { return self.skipWaiting(); }));
+  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(BASE).then(function () { return guardarFichas(c); }); }).then(function () { return self.skipWaiting(); }));
 });
 
 // Solo borra las copias viejas de esta app: las demás PWA del SEPA comparten dirección y almacén.
